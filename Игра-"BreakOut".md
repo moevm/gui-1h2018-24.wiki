@@ -35,6 +35,6 @@
 
 ### Архитектура приложения
 Иерархия интерфейса
-![Иерархия интерфейса](http://ibb.co/cwvzXc)
+![Иерархия интерфейса](http://image.ibb.co/nhLBdH/WImq4_azx_FE.jpg)
 Диаграмма классов игры
 ![Диаграмма классов](https://drive.google.com/open?id=1RJ0_Y9ihIL_sbcVsQyaCc8Txy-4xQiPu)
