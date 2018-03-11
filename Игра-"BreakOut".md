@@ -34,7 +34,4 @@
 * Разработка графики игры
 
 ### Архитектура приложения
-* Иерархия интерфейса
-![Иерархия интерфейса](http://image.ibb.co/nhLBdH/WImq4_azx_FE.jpg)
-* Диаграмма классов игры
-![Диаграмма классов](http://image.ibb.co/mqx7JH/Untitled_Diagram.png)
+https://image.ibb.co/cWVn2n/Architecture.png
