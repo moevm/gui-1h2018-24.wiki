@@ -34,4 +34,4 @@
 * Разработка графики игры
 
 ### Архитектура приложения
-https://image.ibb.co/cWVn2n/Architecture.png
+![Архитектура](https://image.ibb.co/cWVn2n/Architecture.png)
